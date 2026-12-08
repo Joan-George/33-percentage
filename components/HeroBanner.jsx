@@ -7,23 +7,28 @@ const HeroBanner = () => {
 	const SLIDES = IMAGES.map((item) => ({ name: item, src: `/assets/shop-images/${item}` }));
 	return (
 		<div className="p-2">
-			<div className="relative overflow-hidden bg-white">
-				<div className="pb-80 pt-16 sm:pb-40 sm:pt-24 lg:pb-48 lg:pt-40">
+			<div className="relative overflow-hidden bg-transparent">
+				<div className="pb-4 pt-12 sm:pb-10 sm:pt-4 lg:pt-20">
 					<div className="relative mx-auto max-w-7xl px-4 sm:static sm:px-6 lg:px-8 grid md:grid-cols-2">
-						<div className="sm:max-w-lg flex flex-col justify-center">
-							<h1 className="text-4xl font-bold tracking-wide text-gray-900 sm:text-6xl font-mono text-shadow shadow-red-400">
+						<div className="sm:max-w-lg flex flex-col justify-center text-[#A79359]">
+							<h1 className="text-4xl font-bold tracking-wide sm:text-6xl font-mono text-shadow shadow-red-400 text-gray-900">
 								33%
 							</h1>
-							<p className="mt-4 text-xl text-gray-500">RETAIL AT WHOLESLAE PRICE</p>
+							<p className="mt-4 text-xl ">RETAIL AT WHOLESALE PRICE</p>
 							<div className="grid grid-cols-1 gap-8 sm:grid-cols-2 mt-8">
 								<div>
 									<h1>
-										<span className="uppercase tracking-wide text-gray-500 font-bold"> Contact Us </span>
+										<span className="uppercase tracking-wide  font-bold"> Contact Us </span>
 									</h1>
 
 									<ul className="mt-3 flex gap-6">
 										<li>
-											<a href="#" rel="noreferrer" target="_blank" className="text-gray-700 transition hover:opacity-75">
+											<a
+												href="https://m.facebook.com/61560639252556/"
+												rel="noreferrer"
+												target="_blank"
+												className="text-gray-700 transition hover:opacity-75"
+											>
 												<span className="sr-only">Facebook</span>
 
 												<svg className="h-6 w-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -37,7 +42,12 @@ const HeroBanner = () => {
 										</li>
 
 										<li>
-											<a href="#" rel="noreferrer" target="_blank" className="text-gray-700 transition hover:opacity-75">
+											<a
+												href="https://www.instagram.com/33re_ddiyarpalayam/?igsh=MWw5eGN6enM3ampidQ%3D%3D"
+												rel="noreferrer"
+												target="_blank"
+												className="text-gray-700 transition hover:opacity-75"
+											>
 												<span className="sr-only">Instagram</span>
 
 												<svg className="h-6 w-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -92,6 +102,27 @@ const HeroBanner = () => {
 								</div>
 							</div>
 						</div>
+						<div id="footer-section" className=" bg-[#D7D4B0] p-5 rounded-2xl text-[#937A4C] font-mono lg:mt-16 md:hidden mt-5">
+							<div className="sm:flex items-center gap-20 sm:justify-evenly">
+								<div className="self-start mt-3 md:mt-0">
+									<h1 className="font-bold">Call Us</h1>
+									<a href="tel:9952480651" className="text-3xl hover:opacity-65">
+										+91-<span className="tracking-wide">9952480651</span>
+									</a>
+								</div>
+								<div id="timing" className=" self-start mt-3 md:mt-0">
+									<h1 className="font-bold">Timing</h1>
+									<p>Monday - Sunday</p>
+									<p>10:00 AM to 10:00 PM</p>
+								</div>
+								<div id="address" className="self-start mt-3 md:mt-0">
+									<h1 className="font-bold">Address</h1>
+									<p className="text-sm">
+										NO.18, Balaji Nagar, <br></br> Villianur Main Road, Moolakulam, <br></br>Oulgaret, Puducherry - 605010
+									</p>
+								</div>
+							</div>
+						</div>
 						<div>
 							<div className="mt-10">
 								{/* Decorative image grid */}
@@ -105,6 +136,30 @@ const HeroBanner = () => {
 								</Link> */}
 							</div>
 						</div>
+					</div>
+				</div>
+			</div>
+			<div
+				id="footer-section"
+				className=" bg-[#D7D4B0] max-w-7xl mx-auto p-5 rounded-2xl text-[#937A4C] font-mono lg:mt-16 hidden lg:block"
+			>
+				<div className="sm:flex items-center gap-20 sm:justify-evenly">
+					<div className="self-start mt-3 md:mt-0">
+						<h1 className="font-bold">Call Us</h1>
+						<a href="tel:9952480651" className="text-3xl hover:opacity-65">
+							+91-<span className="tracking-wide">9952480651</span>
+						</a>
+					</div>
+					<div id="timing" className=" self-start mt-3 md:mt-0">
+						<h1 className="font-bold">Timing</h1>
+						<p>Monday - Sunday</p>
+						<p>10:00 AM to 10:00 PM</p>
+					</div>
+					<div id="address" className="self-start mt-3 md:mt-0">
+						<h1 className="font-bold">Address</h1>
+						<p>
+							NO.18,Balaji Nagar, <br></br> Villianur Main Road, Moolakulam, <br></br>Oulgaret, Puducherry - 605010
+						</p>
 					</div>
 				</div>
 			</div>

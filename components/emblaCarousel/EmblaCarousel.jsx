@@ -1,7 +1,6 @@
 "use client";
 import ClassNames from "embla-carousel-class-names";
 import useEmblaCarousel from "embla-carousel-react";
-import Image from "next/image";
 import { NextButton, PrevButton, usePrevNextButtons } from "./EmblaCarouselArrowButtons";
 import { DotButton, useDotButton } from "./EmblaCarouselDotButton";
 
@@ -18,7 +17,7 @@ const EmblaCarousel = (props) => {
 				<div className="embla__container">
 					{slides.map((item, index) => (
 						<div className="embla__slide embla__class-names" key={index}>
-							<Image
+							<img
 								width={500}
 								height={500}
 								className="embla__slide__img object-fill"
